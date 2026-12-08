@@ -1,0 +1,237 @@
+participant_id
+site_code_demo
+demo_ages_18_76
+demo_sex_at_birth 
+demo_race_1_1 (and subsequent - check the numbers)
+demo_ethnicity
+demo_school 
+demo_current_employment
+socdemo_communities
+socdemo_highest_grade_school
+socdemo_highest_degree	
+socdemo_daily_activities
+socdemo_earn	
+socdemo_household
+socdemo_income_live
+apolipoprotein_b_s	
+c_reactive_protein_high_sens_s	
+cholesterol_total_cdc_s	
+hdl_cholesterol_cdc_s	
+insulin_s	
+ldl_cholesterol	
+ldl_triglycerides		
+lp_a_cholesterol	
+t3_triiodothyronine_total_s	
+t4_thyroxine_free_s	
+triglycerides_cdc_s	
+tsh_sensitive_s	
+vldl_cholesterol	vldl_triglycerides	
+apolipoprotein_b_s_transf
+c_reactive_protein_high_sens_s_transf
+cholesterol_total_cdc_s_transf	
+hdl_cholesterol_cdc_s_transf	
+insulin_s_transf	
+ldl_cholesterol_transf	
+ldl_triglycerides_transf	
+lp_a_cholesterol_transf	
+t3_triiodothyronine_total_s_transf	
+t4_thyroxine_free_s_transf	
+triglycerides_cdc_s_transf	
+tsh_sensitive_s_transf		
+vldl_cholesterol_transf	
+vldl_triglycerides_transf	
+fast_less_than_8_hours	
+diff_dy_hr	
+fast_8_hr_plus
+subjects_identified_gender	
+gender_at_birth_what_was_o
+wrat5_raw	
+wrat_standard
+fluency_raw	
+fluency_tscore
+cvlt_trial1_raw	cvlt_trial1_tscore	cvlt_trial5_raw	cvlt_trial5_tscore	cvlt_total_raw	cvlt_total_tscore	cvlt_trialb_raw	cvlt_trialb_tscore	cvlt_sdfr_raw	cvlt_sdfr_tscore	cvlt_sdcr_raw	cvlt_sdcr_tscore	cvlt_ldfr_raw	cvlt_ldfr_tscore	cvlt_ldcr_raw	cvlt_ldcr_tscore	cvlt_sem_raw	cvlt_sem_tscore	cvlt_ser_raw	cvlt_ser_tscore	cvlt_prim_raw	cvlt_prim_tscore	cvlt_mid_raw	cvlt_mid_tscore	cvlt_rec_raw	cvlt_rec_tscore	cvlt_slope_raw	cvlt_slope_tscore	cvlt_cons_raw	cvlt_cons_tscore
+traila_trails_a_raw	
+traila_trails_a_tscore
+trailb_trails_b_raw	
+trailb_trails_b_t_score
+bvmt1_raw	bvmt2_raw	bvmt3_raw	bvmt_total_raw	bvmt_total_tscore
+wms_ss_raw	
+wms_ss_tscore
+wasi_vocab_raw	
+wasi_matrix_raw	
+wasi_vocab_tscore	
+wasi_matrix_tscore	
+wasi_fsiq_2
+lns_raw	
+lns_tscore
+stroop_word_raw	stroop_color_raw	stroop_cw_raw	stroop_int_raw	stroop_word_tscore	stroop_color_tscore	stroop_cw_tscore	stroop_int_tscore
+bacs_raw	
+bacs_tscore
+cpt_2d	
+cpt_3d	
+cpt_4d	
+cpt_mean	
+cpt_tscore
+gcs_fluency_t_score	gcs_cvlt_iii_trial_1_5_total_t	gcs_trails_a_t_score	gcs_trails_bt_score	gcs_bvmt_r_t_score	gcs_wms_iii_t_score	gcs_lns_t_score	gcs_stroop_t_score	gcs_bacs_sc_t_score	gcs_cpt_i_p_t_score	gcs_sop_tscore	gcs_av_tscore	gcs_wm_tscore	gcs_verbal_tscore	gcs_visual_tscore	gcs_ef_tscore	gcs_global_composite_score
+fluency_raw_zscore	traila_trails_a_raw_zscore	bacs_raw_zscore	cpt_mean_zscore	lns_raw_zscore	wms_ss_raw_zscore	cvlt_total_raw_zscore	bvmt_total_raw_zscore	trailb_trails_b_raw_zscore	stroop_int_raw_zscore	speed_process_comp	attent_vigilance_comp	work_memory_comp	verbal_learn_comp	visual_learn_comp	execut_fun_comp	global_comp	n_cog_domains
+	cog_dispersion_isd	cog_dispersion_isd_restd	global_comp_min5
+bmi_comb
+vital_heart_rate	
+vital_systolic	
+vital_diastolic	
+vital_bodytemp
+phq9_9	
+phq9_totalscore
+pmq9_total_score
+ymrs_elevated_mood1_v2		
+ymrs_motor_energy_2_v2
+ymrs_was_sex_more_interesting_t_v2
+ymrs_how_many_hours_of_sleep_ar_v2
+ymrs_were_you_annoyed_about_thi_v2	
+ymrs_have_you_been_more_talkati_v2
+ymrs_have_you_had_more_ideas_th_v2
+ymrs_did_you_make_any_new_plans_v2	
+ymrs_how_have_you_gotten_along_v2
+ymrs_how_well_did_you_keep_up_y_v2	
+ymrs_as_you_look_back_were_ther_v2
+New variable to create called ymrs_total by adding the above 11 items:
+madrs_total_score
+bprs_chrbprs_somc	bprs_chrbprs_anxi	bprs_chrbprs_emot	bprs_chrbprs_conc	bprs_chrbprs_guil	bprs_chrbprs_tens	bprs_chrbprs_mann	bprs_chrbprs_gran	bprs_chrbprs_depr	bprs_chrbprs_host	bprs_chrbprs_susp	bprs_chrbprs_hall	bprs_chrbprs_motr	bprs_chrbprs_unco	bprs_chrbprs_unus	bprs_chrbprs_blun	bprs_chrbprs_exci	bprs_chrbprs_diso	
+bprs_total_score
+New variables to create - 5 subscales: 
+BPRS 5-Domain Sub-Scores and Items
+• Anxiety / Depression: Sum the scores for
+	• Somatic concern
+	• Anxiety
+	• Guilt feelings
+	• Depressive mood
+• Anergia: Sum the scores for
+	• Emotional withdrawal
+	• Motor retardation
+	• Blunted affect
+	• Disorientation
+• Thought Disturbance: Sum the scores for
+	• Conceptual disorganization
+	• Grandiosity
+	• Hallucinatory behavior
+	• Unusual thought content
+• Activation: Sum the scores for
+	• Tension
+	• Mannerisms and posturing
+	• Excitement
+• Hostility: Sum the scores for
+	• Hostility
+	• Suspiciousness
+	• Uncooperativeness
+cssrs_chrcssrsb_si1l	cssrs_chrcssrsb_si2l	cssrs_chrcssrsb_si3l	cssrs_chrcssrsb_si4l	cssrs_chrcssrsb_si5l
+(cssrs is score yes =1, no=2)
+CSSRS score calculated from the above by adding the 5 items (lwoer scores=higher risk)
+fast1	fast2	fast3	fast4	fast5	fast6	fast7	fast8	fast9	fast10	fast11	fast12	fast13	fast14	fast15	fast16	fast17	fast18	fast19	fast20	fast21	fast22	fast23	fast24
+FAST score calculated from the above: fast_total (by adding all 24 items); then the 6 domains:
+1. Autonomy (4 items)
+2. Occupational Functioning (5 items)
+3. Cognitive Functioning (5 items)
+4. Financial Issues (2 items)
+5. Interpersonal Relationships (6 items)
+6. Leisure Time (2 items)
+psqi_1	psqi_2	psqi_3	psqi_4	psqi_5a	psqi_5b	psqi_5c	psqi_5d	psqi_5e	psqi_5f	psqi_5g	psqi_5h	psqi_5i	psqi_5othera	psqi_6	psqi_7	psqi_8	psqi_9	psqi_10	psqi_10a	psqi_10b	psqi_10c	psqi_10d	psqi_10e1
+PSQI formaula new variable psqi_total calculated from the above
+pss_totalscore
+pas_age_1	pas_age_2	pas_age_3	pas_age_4	pas_age_333	pas_age_555	pas_age_777	pas_chrpas_pmod_child1	pas_chrpas_pmod_child2	pas_chrpas_pmod_child3	pas_chrpas_pmod_child4	pas_chrpas_pmod_adol_early1	pas_chrpas_pmod_adol_early2	pas_chrpas_pmod_adol_early3	pas_chrpas_pmod_adol_early4	pas_chrpas_pmod_adol_early5	pas_chrpas_pmod_adol_late1	pas_chrpas_pmod_adol_late2	pas_chrpas_pmod_adol_late3	pas_chrpas_pmod_adol_late4	pas_chrpas_pmod_adol_late5	pas_chrpas_pmod_adult1	pas_chrpas_pmod_adult2	pas_chrpas_pmod_adult3v1	pas_chrpas_pmod_adult3v3	pas_education_1	pas_employ_answ_2	pas_worschool_3a	pas_job_or_school_4	pas_estindepence_choices1	pas_galevel1	pas_social_adjustment_12	pas_doi_1	pas_energy_ans_1	pas_patient
+New variables to create pas subdomains and age category scores.
+psych_inpt_yesno
+med_treatment
+suicide_idea_life
+suicide_pastwk_check_1	suicide_pastwk_check_2	suicide_pastwk_check_3	suicide_pastwk_check_7	suicide_pastwk_check_5	suicide_pastwk_check_3_2	suicide_attempt_life
+SCID items below:
+s1_yn
+s3_yn
+s6_yn
+s8_yn
+s9_yn
+s10_yn
+s11_yn
+s12_yn
+s14_yn
+s15_yn
+a1
+a2
+a54
+p8	
+p9	
+p10	
+p11
+p14
+p15
+p17
+p19
+p21
+p23
+p25
+p26
+p28
+p30
+p32
+p34
+p36
+p38
+p40
+p42
+p44
+p46
+p48
+p49
+p50
+p52
+p53
+p54
+p55
+p56
+p58
+p60
+p62
+p64
+p66
+p68
+p70
+p72
+p74
+p75
+p75
+p77
+p79
+p81
+p83
+p93
+p95
+p97
+p102
+p104
+p106
+p109
+p113
+p116
+p117
+p118
+p119
+p120
+p122
+med_hx_2
+med_hx_4
+med_hx_5
+med_hx_23
+med_hx_24
+med_hx_25
+med_hx_41
+med_hx_42
+med_hx_53
+med_hx_57
+med_hx_59
+smok1	smok2	smok3	smok4
+bipolarcare_managmentofbpcare_
+bipolarcare_managmentofbpcare_
+bipolarcare_managmentofbpcare_
+bipolarcare_managmentofbpcare_
+bipolarcare_managmentofbpcare_5
+current_med_ap	current_med_ad	current_med_ms	current_med_stim	current_med_sed_hypn	current_med_antichol	current_med_other_psych	current_med_nonpsych	current_any_psych_med	current_lithium	past_med_ap	past_med_ad	past_med_ms	past_med_stim	past_med_sed_hypn	past_med_antichol	past_med_other_psych	past_med_nonpsych	past_any_psych_med	past_lithium
+
