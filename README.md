@@ -1,4 +1,4 @@
-# Dimensional and Decoupled: Evaluating Multisystem Subtypes in Bipolar I Disorder
+# Evaluating Multisystem Subtypes in Bipolar I Disorder: Evidence from Peripheral Biological and Psychological-Cognitive Measures
 
 Analysis code for Wolff et al. (BD² Integrated Network, baseline data, N = 615 adults with bipolar I disorder).
 The code reproduces every step from the merged BD² export to the results tables and figures.
@@ -86,8 +86,8 @@ optional local file; none are stored in this repository.
 
 ## Protocol and citation
 
-The analysis protocol, including dated amendments, is available at [protocols.io DOI].
-Please cite the article and this archive ([Zenodo DOI]).
+The analysis protocol, including dated amendments, is available at https://doi.org/10.5281/zenodo.24961594.
+Please cite the article and this archive (https://doi.org/10.5281/zenodo.24961518).
 
 ## License
 
